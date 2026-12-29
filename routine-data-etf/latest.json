@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:29:17.261160+00:00",
+  "generated_at": "2026-12-29T23:05:20.694108+00:00",
   "source_notes": "Sem fallbacks/proxies aplicados nesta execucao.",
   "assets": {
     "XEON": {
@@ -87,7 +87,7 @@
       "ticker_used": "MEUD.PA",
       "source": "yfinance",
       "price": 328.3500061035156,
-      "trailing_pe": 17.529024,
+      "trailing_pe": 17.496992,
       "forward_pe": null,
       "return_ytd_pct": 14.276275170789798,
       "return_1y_pct": 15.648770982849335,
@@ -107,7 +107,7 @@
       "ticker_used": "EUDF.DE",
       "source": "yfinance",
       "price": 34.94499969482422,
-      "trailing_pe": 35.294193,
+      "trailing_pe": 35.430546,
       "forward_pe": null,
       "return_ytd_pct": 13.51307412061531,
       "return_1y_pct": 18.51788696438339,
